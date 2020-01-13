@@ -28,7 +28,7 @@ to the same workspace with the generated authentication token.
    your token. The file would look like this:
    ```cfg
    [SLACK]
-   token = 'xoxb-...`
+   token = 'xoxb-...'
    ```
    If you don't have access to the system config file, you can also store
    the token in the user config file (default location:
