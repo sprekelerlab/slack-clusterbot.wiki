@@ -26,7 +26,7 @@ to the same workspace with the generated authentication token.
    multiple users who will use `slack-clusterbot` to communicate with
    the same Slack workspace, this is the location where you want to store
    your token. The file would look like this:
-   ```cfg
+   ```ini
    [SLACK]
    token = 'xoxb-...'
    ```
